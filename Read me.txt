@@ -1,0 +1,46 @@
+# Task Manager Application
+
+A full-stack Task Manager application built using:
+
+- React.js
+- Spring Boot
+- MySQL
+- JWT Authentication
+- Spring Security
+
+## Features
+
+- User Registration
+- User Login
+- JWT Authentication
+- Add Tasks
+- Edit Tasks
+- Delete Tasks
+- Task Status Update
+
+## Tech Stack
+
+Frontend:
+- React
+- Axios
+- React Router
+
+Backend:
+- Spring Boot
+- Spring Security
+- JWT
+- MySQL
+
+## Run Backend
+
+cd backend
+
+./gradlew bootRun
+
+## Run Frontend
+
+cd frontend
+
+npm install
+
+npm start

@@ -1,0 +1,19 @@
+# Node
+frontend/node_modules
+
+# React build
+frontend/build
+
+# Spring Boot
+backend/build
+backend/.gradle
+
+# IDE
+.idea
+.vscode
+
+# OS
+.DS_Store
+
+# Env
+.env
